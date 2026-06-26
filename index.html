@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Гранд-Палас Спорт — премиальный спортивный клуб во Всеволожске</title>
+<meta name="description" content="«Гранд-Палас Спорт» — современный спортивный клуб премиум-класса во Всеволожске. Теннис, бассейн, тренажёрный зал и новая студия пилатеса. Оборудование Technogym, тренеры мирового уровня, просторные залы без очередей." />
+<script>document.documentElement.className = 'js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=3" />
+</head>
+<body>
+
+<!-- ===== LOADER ===== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <img src="assets/img/logo-light.png" alt="" class="loader__logo" />
+    <span class="loader__line"><i></i></span>
+  </div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="#hero" class="brand" aria-label="Гранд-Палас Спорт — на главную">
+      <img src="assets/img/logo.png" class="brand__logo" alt="Гранд-Палас Спорт" />
+    </a>
+
+    <nav class="nav" aria-label="Главное меню">
+      <a href="#about" class="nav__link">Клуб</a>
+      <a href="#directions" class="nav__link">Направления</a>
+      <a href="#pilates" class="nav__link">Пилатес</a>
+      <a href="#trainers" class="nav__link">Тренеры</a>
+      <a href="#gallery" class="nav__link">Галерея</a>
+      <a href="#contacts" class="nav__link">Контакты</a>
+    </nav>
+
+    <div class="header__actions">
+      <a href="tel:+78124499339" class="header__phone">+7 (812) 449-93-39</a>
+      <div class="header__soc">
+        <a href="https://vk.com/grandpalacesport" target="_blank" rel="noopener" aria-label="ВКонтакте"><svg class="ic" viewBox="0 0 54 52.17" fill="currentColor" aria-hidden="true"><path d="M5.48,15.1c2.02,0,6.32,0,7.78,0,.3,0,.57.18.7.45,1.79,3.88,3.96,7.4,6.58,10.5.23.36.77.32.93-.07.82-1.99,2.33-6.84-.59-10.28-.26-.31-.15-.79.22-.94,2.96-1.23,5.86-1.41,8.68-.15.59.27.98.85.98,1.5l.66,9.98c0,.44.4.8.84.71,3.25-.69,5.16-5.56,7.06-10.64.23-.63.82-1.05,1.49-1.05h7.16c.59,0,1.06.52.95,1.1-.67,3.61-4.3,8.29-6.2,10.54-.66.78-.66,1.91,0,2.69l6.4,7.62c.46.55.07,1.38-.64,1.38h-8.1c-.67,0-1.3-.28-1.75-.77l-5.67-4.72c-.29-.32-.85-.43-1.13-.1-.7.85-.65,1.91-.98,4.3-.1.75-.78,1.29-1.53,1.29h-5.54c-.79,0-1.57-.17-2.28-.5-3.18-1.51-11.87-6.85-16.75-21.81-.16-.5.21-1.02.74-1.02Z"/></svg></a>
+        <a href="https://t.me/grandpalacesport" target="_blank" rel="noopener" aria-label="Telegram"><svg class="ic" viewBox="0 0 54 52.17" fill="currentColor" aria-hidden="true"><path d="M20.02,34.53l-.23,5.92c-.01.36.44.53.67.25l3.06-3.73c.13-.16.11-.41-.06-.53l-2.82-2.19c-.24-.19-.59-.02-.61.28Z"/><path d="M41.9,9.86c-6.03,2.43-24.71,10.21-33.4,13.83-1.54.64-1.43,2.86.16,3.36l7.17,2.24c.16.05.34.03.48-.06l15.2-9.22c.73-.44,1.48.54.86,1.12l-10.9,10.36c-.27.25-.24.68.05.9,2.1,1.54,9.55,6.99,13.37,9.78,1.1.81,2.67.19,2.92-1.16,1.29-6.86,4.51-24.02,5.61-29.89.17-.88-.71-1.6-1.54-1.26Z"/></svg></a>
+        <a href="https://instagram.com/grandpalacesport" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" viewBox="0 0 54 52.17" fill="currentColor" aria-hidden="true"><path d="M34.74,5.91h-15.49c-6.87,0-12.43,5.57-12.43,12.43v15.49c0,6.87,5.57,12.43,12.43,12.43h15.49c6.87,0,12.43-5.57,12.43-12.43v-15.49c0-6.87-5.57-12.43-12.43-12.43ZM43.3,32.34c0,5.55-4.5,10.05-10.05,10.05h-12.52c-5.55,0-10.05-4.5-10.05-10.05v-12.52c0-5.55,4.5-10.05,10.05-10.05h12.52c5.55,0,10.05,4.5,10.05,10.05v12.52Z"/><path d="M27.54,15.53c-5.87,0-10.63,4.76-10.63,10.63s4.76,10.63,10.63,10.63,10.63-4.76,10.63-10.63-4.76-10.63-10.63-10.63ZM27.54,32.55c-3.53,0-6.4-2.86-6.4-6.39s2.86-6.4,6.4-6.4,6.39,2.86,6.39,6.4-2.86,6.39-6.39,6.39Z"/><path d="M37.43,13.16c-1.21,0-2.2.99-2.2,2.2s.98,2.2,2.2,2.2,2.2-.98,2.2-2.2-.99-2.2-2.2-2.2Z"/></svg></a>
+      </div>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__nav" aria-label="Мобильное меню">
+    <a href="#about" class="menu__link"><i>01</i>Клуб</a>
+    <a href="#directions" class="menu__link"><i>02</i>Направления</a>
+    <a href="#pilates" class="menu__link"><i>03</i>Студия пилатеса</a>
+    <a href="#trainers" class="menu__link"><i>04</i>Тренеры</a>
+    <a href="#gallery" class="menu__link"><i>05</i>Галерея</a>
+    <a href="#contacts" class="menu__link"><i>06</i>Контакты</a>
+  </nav>
+  <div class="menu__foot">
+    <a href="tel:+78124499339" class="menu__phone">+7 (812) 449-93-39</a>
+    <div class="menu__soc"><a href="https://vk.com/grandpalacesport" target="_blank" rel="noopener">ВКонтакте</a><a href="https://t.me/grandpalacesport" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/grandpalacesport" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+</div>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero__text">
+    <div class="hero__text-in">
+      <p class="hero__label reveal">Спортивный клуб · Всеволожск</p>
+      <h1 class="hero__title">
+        <span class="ln"><span>Искусство</span></span>
+        <span class="ln"><span>быть <em>в&nbsp;форме</em></span></span>
+      </h1>
+      <p class="hero__lead reveal">Премиальный клуб с теннисом, бассейном, тренажёрным залом
+        и новой студией пилатеса. Просторные залы, оборудование Technogym
+        и тренеры мирового уровня.</p>
+      <div class="hero__cta reveal">
+        <a href="#contacts" class="btn btn--solid">Записаться на тренировку</a>
+        <a href="#pilates" class="link-arrow">Студия пилатеса
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <div class="hero__meta reveal">
+      <span>Премиум-формат</span><i></i>
+      <span>Теннис · Бассейн · Зал · Пилатес</span>
+    </div>
+  </div>
+
+  <div class="hero__media">
+    <div class="hero__img-wrap">
+      <img src="assets/img/hero.jpg" alt="Студия пилатеса клуба Гранд-Палас Спорт" class="hero__img" data-parallax="0.12" />
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Вниз"><span>Листайте</span><i></i></a>
+  </div>
+</section>
+
+<!-- ===== INTRO / MANIFEST ===== -->
+<section class="intro section" id="about">
+  <div class="container">
+    <p class="eyebrow reveal">О клубе</p>
+    <p class="statement" data-split>«Гранд-Палас Спорт» — современный клуб премиум-класса
+      во&nbsp;Всеволожске. Пространство, открытое для&nbsp;тех, кто&nbsp;ценит
+      приватность, безупречный сервис и&nbsp;здоровье как&nbsp;инвестицию.</p>
+
+    <div class="intro__cols">
+      <p class="reveal">Мы меняем представление о клубе как о закрытом пространстве «для своих».
+        Здесь рады новым гостям — при сохранении того уровня приватности и качества,
+        к которому привыкла наша аудитория.</p>
+      <p class="reveal">Дизайнерский интерьер, современная вентиляция и зоны для индивидуальных
+        занятий. Окружение, в котором тренировка становится частью статусного образа жизни.</p>
+    </div>
+
+    <div class="figures">
+      <div class="figure reveal"><span class="figure__num" data-count="5">0</span><span class="figure__label">направлений<br>мирового уровня</span></div>
+      <div class="figure reveal"><span class="figure__num" data-count="0">0</span><span class="figure__label">очередей<br>в просторных залах</span></div>
+      <div class="figure reveal"><span class="figure__num" data-count="100" data-suffix="%">0</span><span class="figure__label">персональный<br>подход</span></div>
+      <div class="figure reveal"><span class="figure__num">№1</span><span class="figure__label">премиум-формат<br>во Всеволожске</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DETAIL (image + brands) ===== -->
+<section class="detail section">
+  <div class="container detail__grid">
+    <div class="detail__media img-reveal">
+      <img src="assets/img/studio-2.jpg" alt="Интерьер студии пилатеса" data-parallax="0.08" />
+    </div>
+    <div class="detail__text">
+      <p class="eyebrow reveal">Философия</p>
+      <h2 class="h2 reveal">Премиальный спорт <em>без&nbsp;компромиссов</em></h2>
+      <p class="lead reveal">Каждая деталь продумана — от света и акустики залов
+        до сервиса в раздевалках. Мы создаём клуб, в который хочется возвращаться.</p>
+      <ul class="ticks">
+        <li class="reveal">Современное оборудование ведущих мировых брендов</li>
+        <li class="reveal">Тренеры с профильным образованием и международными сертификатами</li>
+        <li class="reveal">Просторные залы без очередей и приватные зоны</li>
+        <li class="reveal">Премиальный сервис в раздевалках</li>
+      </ul>
+      <div class="detail__brand reveal">
+        <span>Оборудование</span><strong>TECHNOGYM</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DIRECTIONS (editorial list) ===== -->
+<section class="dir section" id="directions">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Направления</p>
+      <h2 class="h2 reveal">Всё лучшее — <em>под&nbsp;одной крышей</em></h2>
+    </div>
+
+    <ul class="dir-list">
+      <a href="#pilates" class="dir-row reveal">
+        <span class="dir-row__idx">01</span>
+        <span class="dir-row__name">Студия пилатеса</span>
+        <span class="dir-row__desc">Новое приоритетное направление. Реформеры и кадиллаки в светлом панорамном зале.</span>
+        <span class="dir-row__tag dir-row__tag--new">Новое</span>
+        <span class="dir-row__arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <div class="dir-row reveal">
+        <span class="dir-row__idx">02</span>
+        <span class="dir-row__name">Теннисные корты</span>
+        <span class="dir-row__desc">Профессиональные корты для игры и тренировок круглый год.</span>
+        <span class="dir-row__tag">Действующее</span>
+        <span class="dir-row__arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="dir-row reveal">
+        <span class="dir-row__idx">03</span>
+        <span class="dir-row__name">Бассейн</span>
+        <span class="dir-row__desc">Одно из ключевых преимуществ клуба. Чистая вода и атмосфера спокойствия.</span>
+        <span class="dir-row__tag">Ключевое</span>
+        <span class="dir-row__arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="dir-row reveal">
+        <span class="dir-row__idx">04</span>
+        <span class="dir-row__name">Тренажёрный зал</span>
+        <span class="dir-row__desc">Современное оборудование Technogym и просторные зоны для силовых и кардио.</span>
+        <span class="dir-row__tag">Основное</span>
+        <span class="dir-row__arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+      <div class="dir-row reveal">
+        <span class="dir-row__idx">05</span>
+        <span class="dir-row__name">Тренерский состав</span>
+        <span class="dir-row__desc">Команда с международными сертификатами и спортивными званиями.</span>
+        <span class="dir-row__tag">Скоро</span>
+        <span class="dir-row__arrow"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== PILATES SPOTLIGHT (horizontal) ===== -->
+<section class="pil" id="pilates">
+  <div class="pil__intro container">
+    <p class="eyebrow eyebrow--light reveal">Приоритетное направление</p>
+    <h2 class="h2 h2--light reveal">Студия <em>пилатеса</em></h2>
+    <p class="lead lead--light reveal">Светлый панорамный зал с видом на природу, премиальные
+      реформеры, кадиллаки и стулья. Пространство, где сила встречается с грацией.</p>
+  </div>
+
+  <div class="pil__h" id="pilHoriz">
+    <div class="pil__track" id="pilTrack">
+      <article class="pil-slide">
+        <div class="pil-slide__img"><img src="assets/img/gallery/g04.jpg" alt="Реформеры в студии пилатеса" /></div>
+        <div class="pil-slide__cap"><i>01</i><span>Зона реформеров</span><p>Панорамные окна и естественный свет в течение всего дня.</p></div>
+      </article>
+      <article class="pil-slide">
+        <div class="pil-slide__img"><img src="assets/img/gallery/g06.jpg" alt="Оборудование Cadillac" /></div>
+        <div class="pil-slide__cap"><i>02</i><span>Cadillac &amp; башни</span><p>Профессиональное оборудование для любого уровня подготовки.</p></div>
+      </article>
+      <article class="pil-slide">
+        <div class="pil-slide__img"><img src="assets/img/gallery/g01.jpg" alt="Панорамный зал пилатеса" /></div>
+        <div class="pil-slide__cap"><i>03</i><span>Панорамный зал</span><p>Деревянные потолки, мягкий свет и виды на зелень вокруг.</p></div>
+      </article>
+      <article class="pil-slide">
+        <div class="pil-slide__img"><img src="assets/img/gallery/g03.jpg" alt="Зона индивидуальных тренировок" /></div>
+        <div class="pil-slide__cap"><i>04</i><span>Индивидуальные зоны</span><p>Приватные пространства для персональных тренировок.</p></div>
+      </article>
+      <article class="pil-slide pil-slide--cta">
+        <div class="pil-slide__cta">
+          <h3>Первая тренировка</h3>
+          <p>Познакомьтесь со студией и подберите программу вместе с тренером.</p>
+          <a href="#contacts" class="btn btn--gold">Записаться</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRAINERS ===== -->
+<section class="trainers section" id="trainers">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow reveal">Команда</p>
+      <h2 class="h2 reveal">Тренеры <em>с&nbsp;именем</em></h2>
+    </div>
+
+    <div class="trainers__grid">
+      <article class="trainer reveal">
+        <div class="trainer__photo img-reveal">
+          <img src="assets/img/trainer-1.jpg" alt="Тренер по пилатесу" loading="lazy" decoding="async" />
+        </div>
+        <div class="trainer__info">
+          <h3>Анна Сергеева</h3>
+          <p>Пилатес · Реформер</p>
+        </div>
+      </article>
+      <article class="trainer reveal">
+        <div class="trainer__photo img-reveal">
+          <img src="assets/img/trainer-2.jpg" alt="Персональный тренер" loading="lazy" decoding="async" />
+        </div>
+        <div class="trainer__info">
+          <h3>Андрей Волков</h3>
+          <p>Персональный тренер</p>
+        </div>
+      </article>
+      <article class="trainer reveal">
+        <div class="trainer__photo img-reveal">
+          <img src="assets/img/trainer-3.jpg" alt="Тренер по теннису" loading="lazy" decoding="async" />
+        </div>
+        <div class="trainer__info">
+          <h3>Елена Морозова</h3>
+          <p>Теннис · Фитнес</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gal section" id="gallery">
+  <div class="container gal__head">
+    <div class="section-head">
+      <p class="eyebrow reveal">Галерея</p>
+      <h2 class="h2 reveal">Загляните <em>внутрь</em></h2>
+    </div>
+  </div>
+
+  <div class="gal__show container" id="galShow">
+    <div class="gal__stage">
+      <div class="gal__slide is-active"><img src="assets/img/studio-3.jpg" alt="Интерьер клуба" /></div>
+      <div class="gal__slide"><img src="assets/img/studio-4.jpg" alt="Зал пилатеса" /></div>
+      <div class="gal__slide"><img src="assets/img/studio-5.jpg" alt="Оборудование пилатес" /></div>
+      <div class="gal__slide"><img src="assets/img/gallery/g08.jpg" alt="Детали интерьера" /></div>
+      <div class="gal__slide"><img src="assets/img/studio-6.jpg" alt="Холл клуба" /></div>
+    </div>
+    <div class="gal__bar">
+      <div class="gal__info">
+        <span class="gal__count"><i id="galCur">01</i> / <span id="galTotal">05</span></span>
+        <span class="gal__name" id="galName">Панорамный зал</span>
+      </div>
+      <div class="gal__nav">
+        <button class="gal__btn" id="galPrev" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button class="gal__btn" id="galNext" aria-label="Вперёд"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="gal__thumbs" id="galThumbs">
+      <button class="gal__thumb is-active" data-name="Панорамный зал"><img src="assets/img/studio-3.jpg" alt="" /></button>
+      <button class="gal__thumb" data-name="Зона реформеров"><img src="assets/img/studio-4.jpg" alt="" /></button>
+      <button class="gal__thumb" data-name="Оборудование"><img src="assets/img/studio-5.jpg" alt="" /></button>
+      <button class="gal__thumb" data-name="Детали интерьера"><img src="assets/img/gallery/g08.jpg" alt="" /></button>
+      <button class="gal__thumb" data-name="Холл клуба"><img src="assets/img/studio-6.jpg" alt="" /></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta">
+  <div class="container cta__inner">
+    <p class="eyebrow eyebrow--light reveal">Присоединяйтесь</p>
+    <h2 class="cta__title reveal">Сделайте здоровье <em>инвестицией</em></h2>
+    <p class="cta__sub reveal">Запишитесь на тренировку или свяжитесь с нами — расскажем о клубе,
+      покажем залы и подберём направление.</p>
+    <div class="cta__actions reveal">
+      <a href="#contacts" class="btn btn--gold">Записаться на тренировку</a>
+      <a href="tel:+78124499339" class="link-arrow link-arrow--light">+7 (812) 449-93-39
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACTS ===== -->
+<section class="contacts section" id="contacts">
+  <div class="container contacts__grid">
+    <div class="contacts__info">
+      <p class="eyebrow reveal">Контакты</p>
+      <h2 class="h2 reveal">Будем рады <em>видеть вас</em></h2>
+
+      <div class="contacts__rows">
+        <div class="c-row reveal"><span class="c-row__k">Адрес</span><a href="https://yandex.ru/maps/?text=Всеволожск, Октябрьский проспект, 180" target="_blank" rel="noopener" class="c-row__v">г. Всеволожск, Октябрьский пр., 180</a></div>
+        <div class="c-row reveal"><span class="c-row__k">Телефон</span><a href="tel:+78124499339" class="c-row__v">+7 (812) 449-93-39</a></div>
+        <div class="c-row reveal"><span class="c-row__k">Почта</span><a href="mailto:info@gpsport.ru" class="c-row__v">info@gpsport.ru</a></div>
+        <div class="c-row reveal"><span class="c-row__k">Часы</span><span class="c-row__v">Ежедневно · 09:00 — 22:00</span></div>
+      </div>
+
+      <div class="contacts__soc reveal">
+        <a href="https://vk.com/grandpalacesport" target="_blank" rel="noopener" aria-label="ВКонтакте"><svg viewBox="0 0 54 52.17" fill="currentColor"><path d="M5.48,15.1c2.02,0,6.32,0,7.78,0,.3,0,.57.18.7.45,1.79,3.88,3.96,7.4,6.58,10.5.23.36.77.32.93-.07.82-1.99,2.33-6.84-.59-10.28-.26-.31-.15-.79.22-.94,2.96-1.23,5.86-1.41,8.68-.15.59.27.98.85.98,1.5l.66,9.98c0,.44.4.8.84.71,3.25-.69,5.16-5.56,7.06-10.64.23-.63.82-1.05,1.49-1.05h7.16c.59,0,1.06.52.95,1.1-.67,3.61-4.3,8.29-6.2,10.54-.66.78-.66,1.91,0,2.69l6.4,7.62c.46.55.07,1.38-.64,1.38h-8.1c-.67,0-1.3-.28-1.75-.77l-5.67-4.72c-.29-.32-.85-.43-1.13-.1-.7.85-.65,1.91-.98,4.3-.1.75-.78,1.29-1.53,1.29h-5.54c-.79,0-1.57-.17-2.28-.5-3.18-1.51-11.87-6.85-16.75-21.81-.16-.5.21-1.02.74-1.02Z"/></svg></a>
+        <a href="https://t.me/grandpalacesport" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 54 52.17" fill="currentColor"><path d="M20.02,34.53l-.23,5.92c-.01.36.44.53.67.25l3.06-3.73c.13-.16.11-.41-.06-.53l-2.82-2.19c-.24-.19-.59-.02-.61.28Z"/><path d="M41.9,9.86c-6.03,2.43-24.71,10.21-33.4,13.83-1.54.64-1.43,2.86.16,3.36l7.17,2.24c.16.05.34.03.48-.06l15.2-9.22c.73-.44,1.48.54.86,1.12l-10.9,10.36c-.27.25-.24.68.05.9,2.1,1.54,9.55,6.99,13.37,9.78,1.1.81,2.67.19,2.92-1.16,1.29-6.86,4.51-24.02,5.61-29.89.17-.88-.71-1.6-1.54-1.26Z"/></svg></a>
+        <a href="https://instagram.com/grandpalacesport" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 54 52.17" fill="currentColor"><path d="M34.74,5.91h-15.49c-6.87,0-12.43,5.57-12.43,12.43v15.49c0,6.87,5.57,12.43,12.43,12.43h15.49c6.87,0,12.43-5.57,12.43-12.43v-15.49c0-6.87-5.57-12.43-12.43-12.43ZM43.3,32.34c0,5.55-4.5,10.05-10.05,10.05h-12.52c-5.55,0-10.05-4.5-10.05-10.05v-12.52c0-5.55,4.5-10.05,10.05-10.05h12.52c5.55,0,10.05,4.5,10.05,10.05v12.52Z"/><path d="M27.54,15.53c-5.87,0-10.63,4.76-10.63,10.63s4.76,10.63,10.63,10.63,10.63-4.76,10.63-10.63-4.76-10.63-10.63-10.63ZM27.54,32.55c-3.53,0-6.4-2.86-6.4-6.39s2.86-6.4,6.4-6.4,6.39,2.86,6.39,6.4-2.86,6.39-6.39,6.39Z"/><path d="M37.43,13.16c-1.21,0-2.2.99-2.2,2.2s.98,2.2,2.2,2.2,2.2-.98,2.2-2.2-.99-2.2-2.2-2.2Z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="contacts__map reveal">
+      <div class="map-card img-reveal img-reveal--dark">
+        <div class="map-card__grid" aria-hidden="true"></div>
+        <span class="map-card__pin"><svg viewBox="0 0 24 24"><path d="M12 2c-4 0-7 3-7 7 0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/></svg></span>
+        <div class="map-card__label">
+          <strong>Гранд-Палас Спорт</strong>
+          <span>г. Всеволожск, Октябрьский пр., 180</span>
+          <a href="https://yandex.ru/maps/?text=Всеволожск, Октябрьский проспект, 180" target="_blank" rel="noopener" class="map-card__link">Открыть на карте
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__top">
+    <div class="footer__brand">
+      <img src="assets/img/logo-light.png" alt="Гранд-Палас Спорт" class="footer__logo" />
+      <p>Премиальный спортивный клуб во Всеволожске. Теннис, бассейн, тренажёрный зал и студия пилатеса.</p>
+    </div>
+    <div class="footer__cols">
+      <div class="footer__col">
+        <h4>Навигация</h4>
+        <a href="#about">Клуб</a>
+        <a href="#directions">Направления</a>
+        <a href="#pilates">Студия пилатеса</a>
+        <a href="#trainers">Тренеры</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <a href="tel:+78124499339">+7 (812) 449-93-39</a>
+        <a href="mailto:info@gpsport.ru">info@gpsport.ru</a>
+        <a href="#contacts">г. Всеволожск, Октябрьский пр., 180</a>
+        <a href="#contacts">09:00 — 22:00</a>
+      </div>
+      <div class="footer__col">
+        <h4>Соцсети</h4>
+        <a href="https://vk.com/grandpalacesport" target="_blank" rel="noopener">ВКонтакте</a>
+        <a href="https://t.me/grandpalacesport" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://instagram.com/grandpalacesport" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© 2026 Спортивный клуб «Гранд-Палас Спорт»</span>
+    <a href="#hero" class="footer__up">Наверх ↑</a>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/main.js?v=3"></script>
+</body>
+</html>
